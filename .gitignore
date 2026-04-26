@@ -1,0 +1,21 @@
+# Java compiled output
+*.class
+*.jar
+
+# Python cache
+__pycache__/
+*.pyc
+
+# C build output
+*.o
+*.out
+a.out
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / tools
+.vscode/
+.idea/
+.claude/
